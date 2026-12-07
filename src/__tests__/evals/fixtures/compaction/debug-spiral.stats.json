@@ -1,0 +1,14 @@
+{
+  "name": "debug-spiral",
+  "model": "gpt-5.6-sol",
+  "estTokens": 185678,
+  "chars": 742711,
+  "messageCount": 73,
+  "fillerMessages": 17,
+  "authoringUsage": {
+    "prompt_tokens": 8217,
+    "completion_tokens": 26833
+  },
+  "missingEvidence": [],
+  "withinBand": true
+}
